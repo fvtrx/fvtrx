@@ -6,9 +6,9 @@
 
 ## 🚀 About Me
 
-I am currently working as a **full-time software engineer** specializing in **Front-End development** at [**Ryt Bank**](https://rytbank.my).
+I am currently working as a **full-time software engineer** specializing in **Front-End development** at [**DataFlows**](https://dataflows.co).
 
-I started my career as a software engineer (mobile developer) in **September 2019**. As of today, I have **5+ years of experience** working as a front-end/mobile developer. I'm also a **part-time vocal/percussionist coach** during my leisure time.
+I started my career as a software engineer (mobile developer) in **September 2019**. As of today, I have **6+ years of experience** working as a front-end/mobile developer. I'm also a **part-time vocal/percussionist coach** during my leisure time.
 
 > *P/s: Love to sing by the way* 🎵
 
@@ -25,6 +25,7 @@ I started my career as a software engineer (mobile developer) in **September 201
 
 ### Frontend & Frameworks
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![React Native](https://img.shields.io/badge/React_Native-F7DF1E?style=for-the-badge&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
 ![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
