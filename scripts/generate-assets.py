@@ -10,7 +10,7 @@ SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-se
 phrases = [
     "Full Stack Engineer @ Ministry of Finance, Malaysia",
     "Shipping web & mobile products since 2019",
-    "React · React Native · TypeScript · Go",
+    "React · React Native · TypeScript",
     "Part-time vocal & percussion coach",
 ]
 FS = 24; CW = FS * 0.602; X0 = 80; Y = 232
