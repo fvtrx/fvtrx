@@ -1,77 +1,196 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Career timeline from 2018 to now">
-  <title>Career timeline: Graduan, IMT Tech, Hokenso, OCBC, Decube, Ryt Bank, Data Flows, Ministry of Finance Malaysia</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Career timeline from 2018 to now">
+  <title>Career timeline: Full Stack Engineer at Ministry of Finance, Malaysia · Dec 2026 – present, Mobile App Developer at Data Flows Sdn. Bhd. · Jun 2026 – Dec 2026, Senior Frontend Developer at Ryt Bank · Oct 2025 – Feb 2026, Front-end Developer at Decube · May 2024 – Oct 2025, Mobile App Developer at OCBC (Malaysia) · Jun 2021 – May 2024, Mobile Engineer at Hokenso (Hitachi eBworx) · Oct 2020 – Jun 2021, Mobile Developer at IMT Tech · Sep 2019 – Oct 2020, Web Developer Intern at Graduan · Sep 2018 – Dec 2018</title>
   <defs>
     <linearGradient id="g" x1="90" x2="1110" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#8B7BFF"/><stop offset="0.7" stop-color="#FF6B9D"/><stop offset="1" stop-color="#3DD9FF"/>
     </linearGradient>
-    <clipPath id="frame"><rect width="1200" height="220" rx="20"/></clipPath>
+    <clipPath id="frame"><rect width="1200" height="330" rx="20"/></clipPath>
   </defs>
   <style>
-    .co  { font: 700 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #E8E8F5; }
-    .cur { fill: #3DD9FF; }
-    .yr  { font: 500 12px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #7A7A9A; }
-    .pop { opacity: 0; animation: pop .5s cubic-bezier(.2,.9,.3,1.3) forwards; transform-box: fill-box; transform-origin: center; }
-    @keyframes pop { from { opacity: 0; transform: scale(.6) } to { opacity: 1; transform: none } }
-    @media (prefers-reduced-motion: reduce) { .pop { animation: none; opacity: 1; } }
+    .co    { font: 700 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .yr    { font: 500 12px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #6E6E8F; }
+    .role  { font: 700 17px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #F2F2FA; }
+    .meta  { font: 500 12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #8A8AA8; }
+    .sum   { font: 400 14.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #D4D4E4; }
+    .stack { font: 600 11.5px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; letter-spacing: .3px; }
+    .pop   { opacity: 0; animation: pop .5s cubic-bezier(.2,.9,.3,1.3) forwards; }
+    .cards { opacity: 0; animation: show .5s ease-out 3.2s forwards; }
+    @keyframes pop  { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: none } }
+    @keyframes show { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
+    @media (prefers-reduced-motion: reduce) { .pop, .cards { animation: none; opacity: 1; } }
   </style>
   <g clip-path="url(#frame)">
-    <rect width="1200" height="220" fill="#0B0B14"/>
-    <line x1="90" y1="112" x2="1110" y2="112" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="4" stroke-linecap="round"/>
-    <line x1="90" y1="112" x2="1110" y2="112" stroke="url(#g)" stroke-width="4" stroke-linecap="round" stroke-dasharray="1020" stroke-dashoffset="1020">
+    <rect width="1200" height="330" fill="#0B0B14"/>
+    <line x1="90" y1="96" x2="1110" y2="96" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="4" stroke-linecap="round"/>
+    <line x1="90" y1="96" x2="1110" y2="96" stroke="url(#g)" stroke-width="4" stroke-linecap="round" stroke-dasharray="1020" stroke-dashoffset="1020">
       <animate attributeName="stroke-dashoffset" from="1020" to="0" dur="3.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.2 1"/>
     </line>
     
     <g class="pop" style="animation-delay:0.11s">
-      
-      <circle cx="124.6" cy="112" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
-      <text class="co" x="124.6" y="66" text-anchor="middle">Graduan</text>
-      <text class="yr" x="124.6" y="86" text-anchor="middle">2018 · Intern</text>
+      <circle cx="124.6" cy="96" r="15" fill="#8B7BFF" fill-opacity="0.18" stroke="#8B7BFF" stroke-opacity="0.6" opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.8613;0.8750;0.9863;1.0000" values="0;0;1;1;0"/></circle>
+      <circle cx="124.6" cy="96" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
+      <circle cx="124.6" cy="96" r="3" fill="#8B7BFF" opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.8613;0.8750;0.9863;1.0000" values="0;0;1;1;0"/></circle>
+      <text class="co" x="124.6" y="56" text-anchor="middle" fill="#A3A3C2">Graduan<animate attributeName="fill" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.8613;0.8750;0.9863;1.0000" values="#A3A3C2;#A3A3C2;#FFFFFF;#FFFFFF;#A3A3C2"/></text>
+      <text class="yr" x="124.6" y="74" text-anchor="middle">2018</text>
     </g>
     <g class="pop" style="animation-delay:0.47s">
-      
-      <circle cx="239.8" cy="112" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
-      <text class="co" x="239.8" y="152" text-anchor="middle">IMT Tech</text>
-      <text class="yr" x="239.8" y="172" text-anchor="middle">2019</text>
+      <circle cx="239.8" cy="96" r="15" fill="#8B7BFF" fill-opacity="0.18" stroke="#8B7BFF" stroke-opacity="0.6" opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.7363;0.7500;0.8613;0.8750;1.0000" values="0;0;1;1;0;0"/></circle>
+      <circle cx="239.8" cy="96" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
+      <circle cx="239.8" cy="96" r="3" fill="#8B7BFF" opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.7363;0.7500;0.8613;0.8750;1.0000" values="0;0;1;1;0;0"/></circle>
+      <text class="co" x="239.8" y="136" text-anchor="middle" fill="#A3A3C2">IMT Tech<animate attributeName="fill" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.7363;0.7500;0.8613;0.8750;1.0000" values="#A3A3C2;#A3A3C2;#FFFFFF;#FFFFFF;#A3A3C2;#A3A3C2"/></text>
+      <text class="yr" x="239.8" y="154" text-anchor="middle">2019</text>
     </g>
     <g class="pop" style="animation-delay:0.86s">
-      
-      <circle cx="364.3" cy="112" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
-      <text class="co" x="364.3" y="66" text-anchor="middle">Hokenso</text>
-      <text class="yr" x="364.3" y="86" text-anchor="middle">2020</text>
+      <circle cx="364.3" cy="96" r="15" fill="#8B7BFF" fill-opacity="0.18" stroke="#8B7BFF" stroke-opacity="0.6" opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.6113;0.6250;0.7363;0.7500;1.0000" values="0;0;1;1;0;0"/></circle>
+      <circle cx="364.3" cy="96" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
+      <circle cx="364.3" cy="96" r="3" fill="#8B7BFF" opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.6113;0.6250;0.7363;0.7500;1.0000" values="0;0;1;1;0;0"/></circle>
+      <text class="co" x="364.3" y="56" text-anchor="middle" fill="#A3A3C2">Hokenso<animate attributeName="fill" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.6113;0.6250;0.7363;0.7500;1.0000" values="#A3A3C2;#A3A3C2;#FFFFFF;#FFFFFF;#A3A3C2;#A3A3C2"/></text>
+      <text class="yr" x="364.3" y="74" text-anchor="middle">2020</text>
     </g>
     <g class="pop" style="animation-delay:1.10s">
-      
-      <circle cx="441.5" cy="112" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
-      <text class="co" x="441.5" y="152" text-anchor="middle">OCBC</text>
-      <text class="yr" x="441.5" y="172" text-anchor="middle">2021</text>
+      <circle cx="441.5" cy="96" r="15" fill="#8B7BFF" fill-opacity="0.18" stroke="#8B7BFF" stroke-opacity="0.6" opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.4863;0.5000;0.6113;0.6250;1.0000" values="0;0;1;1;0;0"/></circle>
+      <circle cx="441.5" cy="96" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
+      <circle cx="441.5" cy="96" r="3" fill="#8B7BFF" opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.4863;0.5000;0.6113;0.6250;1.0000" values="0;0;1;1;0;0"/></circle>
+      <text class="co" x="441.5" y="136" text-anchor="middle" fill="#A3A3C2">OCBC<animate attributeName="fill" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.4863;0.5000;0.6113;0.6250;1.0000" values="#A3A3C2;#A3A3C2;#FFFFFF;#FFFFFF;#A3A3C2;#A3A3C2"/></text>
+      <text class="yr" x="441.5" y="154" text-anchor="middle">2021</text>
     </g>
     <g class="pop" style="animation-delay:2.15s">
-      
-      <circle cx="775.8" cy="112" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
-      <text class="co" x="775.8" y="66" text-anchor="middle">Decube</text>
-      <text class="yr" x="775.8" y="86" text-anchor="middle">2024</text>
+      <circle cx="775.8" cy="96" r="15" fill="#8B7BFF" fill-opacity="0.18" stroke="#8B7BFF" stroke-opacity="0.6" opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.3613;0.3750;0.4863;0.5000;1.0000" values="0;0;1;1;0;0"/></circle>
+      <circle cx="775.8" cy="96" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
+      <circle cx="775.8" cy="96" r="3" fill="#8B7BFF" opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.3613;0.3750;0.4863;0.5000;1.0000" values="0;0;1;1;0;0"/></circle>
+      <text class="co" x="775.8" y="56" text-anchor="middle" fill="#A3A3C2">Decube<animate attributeName="fill" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.3613;0.3750;0.4863;0.5000;1.0000" values="#A3A3C2;#A3A3C2;#FFFFFF;#FFFFFF;#A3A3C2;#A3A3C2"/></text>
+      <text class="yr" x="775.8" y="74" text-anchor="middle">2024</text>
     </g>
     <g class="pop" style="animation-delay:2.67s">
-      
-      <circle cx="940.6" cy="112" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
-      <text class="co" x="940.6" y="152" text-anchor="middle">Ryt Bank</text>
-      <text class="yr" x="940.6" y="172" text-anchor="middle">2025</text>
+      <circle cx="940.6" cy="96" r="15" fill="#8B7BFF" fill-opacity="0.18" stroke="#8B7BFF" stroke-opacity="0.6" opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.2363;0.2500;0.3613;0.3750;1.0000" values="0;0;1;1;0;0"/></circle>
+      <circle cx="940.6" cy="96" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
+      <circle cx="940.6" cy="96" r="3" fill="#8B7BFF" opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.2363;0.2500;0.3613;0.3750;1.0000" values="0;0;1;1;0;0"/></circle>
+      <text class="co" x="940.6" y="136" text-anchor="middle" fill="#A3A3C2">Ryt Bank<animate attributeName="fill" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.2363;0.2500;0.3613;0.3750;1.0000" values="#A3A3C2;#A3A3C2;#FFFFFF;#FFFFFF;#A3A3C2;#A3A3C2"/></text>
+      <text class="yr" x="940.6" y="154" text-anchor="middle">2025</text>
     </g>
     <g class="pop" style="animation-delay:2.90s">
-      
-      <circle cx="1014.3" cy="112" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
-      <text class="co" x="1014.3" y="66" text-anchor="middle">Data Flows</text>
-      <text class="yr" x="1014.3" y="86" text-anchor="middle">2026</text>
+      <circle cx="1014.3" cy="96" r="15" fill="#8B7BFF" fill-opacity="0.18" stroke="#8B7BFF" stroke-opacity="0.6" opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.1113;0.1250;0.2363;0.2500;1.0000" values="0;0;1;1;0;0"/></circle>
+      <circle cx="1014.3" cy="96" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
+      <circle cx="1014.3" cy="96" r="3" fill="#8B7BFF" opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.1113;0.1250;0.2363;0.2500;1.0000" values="0;0;1;1;0;0"/></circle>
+      <text class="co" x="1014.3" y="56" text-anchor="middle" fill="#A3A3C2">Data Flows<animate attributeName="fill" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.1113;0.1250;0.2363;0.2500;1.0000" values="#A3A3C2;#A3A3C2;#FFFFFF;#FFFFFF;#A3A3C2;#A3A3C2"/></text>
+      <text class="yr" x="1014.3" y="74" text-anchor="middle">2026</text>
     </g>
     <g class="pop" style="animation-delay:3.09s">
-      
-      <circle cx="1075.4" cy="112" r="8" fill="none" stroke="#3DD9FF" stroke-width="2">
+      <circle cx="1075.4" cy="96" r="8" fill="none" stroke="#3DD9FF" stroke-width="2">
         <animate attributeName="r" begin="3.39s" dur="1.8s" values="8;22" repeatCount="indefinite"/>
         <animate attributeName="opacity" begin="3.39s" dur="1.8s" values="0.9;0" repeatCount="indefinite"/>
       </circle>
-      <circle cx="1075.4" cy="112" r="7" fill="#0B0B14" stroke="#3DD9FF" stroke-width="3"/>
-      <text class="co cur" x="1075.4" y="152" text-anchor="middle">MOF Malaysia</text>
-      <text class="yr" x="1075.4" y="172" text-anchor="middle">Now</text>
+      <circle cx="1075.4" cy="96" r="15" fill="#3DD9FF" fill-opacity="0.18" stroke="#3DD9FF" stroke-opacity="0.6" opacity="1"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.1113;0.1250;0.9863;1.0000" values="1;1;0;0;1"/></circle>
+      <circle cx="1075.4" cy="96" r="7" fill="#0B0B14" stroke="#3DD9FF" stroke-width="3"/>
+      <circle cx="1075.4" cy="96" r="3" fill="#3DD9FF" opacity="1"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.1113;0.1250;0.9863;1.0000" values="1;1;0;0;1"/></circle>
+      <text class="co" x="1075.4" y="136" text-anchor="middle" fill="#FFFFFF">MOF Malaysia<animate attributeName="fill" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.1113;0.1250;0.9863;1.0000" values="#FFFFFF;#FFFFFF;#3DD9FF;#3DD9FF;#FFFFFF"/></text>
+      <text class="yr" x="1075.4" y="154" text-anchor="middle">Now</text>
+    </g>
+    <g class="cards">
+    <g opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.8613;0.8750;0.9863;1.0000" values="0;0;1;1;0"/>
+      <rect x="24.0" y="196" width="520" height="110" rx="14" fill="#16162A" stroke="#8B7BFF" stroke-opacity="0.45"/>
+      <polygon points="115.6,196.8 124.6,187 133.6,196.8" fill="#16162A"/>
+      <polyline points="115.6,196 124.6,187 133.6,196" fill="none" stroke="#8B7BFF" stroke-opacity="0.45"/>
+      <rect x="40.0" y="214" width="3" height="44" rx="1.5" fill="#8B7BFF"/>
+      <text class="role" x="54.0" y="228">Web Developer Intern</text>
+      <text class="meta" x="54.0" y="248">Graduan · Sep 2018 – Dec 2018</text>
+      <text class="sum" x="40.0" y="276">Built a support site in Laravel.</text>
+      <text class="stack" x="40.0" y="294" fill="#8B7BFF">Laravel · Sass</text>
+      <rect x="40.0" y="302" height="2" rx="1" width="0" fill="#8B7BFF" opacity="0.6">
+        <animate attributeName="width" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.8750;0.9996;1.0000;1.0000" values="0;0;488;0;0"/>
+      </rect>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.7363;0.7500;0.8613;0.8750;1.0000" values="0;0;1;1;0;0"/>
+      <rect x="24.0" y="196" width="520" height="110" rx="14" fill="#16162A" stroke="#8B7BFF" stroke-opacity="0.45"/>
+      <polygon points="230.8,196.8 239.8,187 248.8,196.8" fill="#16162A"/>
+      <polyline points="230.8,196 239.8,187 248.8,196" fill="none" stroke="#8B7BFF" stroke-opacity="0.45"/>
+      <rect x="40.0" y="214" width="3" height="44" rx="1.5" fill="#8B7BFF"/>
+      <text class="role" x="54.0" y="228">Mobile Developer</text>
+      <text class="meta" x="54.0" y="248">IMT Tech · Sep 2019 – Oct 2020</text>
+      <text class="sum" x="40.0" y="276">Building-management apps, shipped to the App Store and Google Play.</text>
+      <text class="stack" x="40.0" y="294" fill="#8B7BFF">NativeScript · Vue</text>
+      <rect x="40.0" y="302" height="2" rx="1" width="0" fill="#8B7BFF" opacity="0.6">
+        <animate attributeName="width" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.7500;0.8746;0.8750;1.0000" values="0;0;488;0;0"/>
+      </rect>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.6113;0.6250;0.7363;0.7500;1.0000" values="0;0;1;1;0;0"/>
+      <rect x="104.3" y="196" width="520" height="110" rx="14" fill="#16162A" stroke="#8B7BFF" stroke-opacity="0.45"/>
+      <polygon points="355.3,196.8 364.3,187 373.3,196.8" fill="#16162A"/>
+      <polyline points="355.3,196 364.3,187 373.3,196" fill="none" stroke="#8B7BFF" stroke-opacity="0.45"/>
+      <rect x="120.3" y="214" width="3" height="44" rx="1.5" fill="#8B7BFF"/>
+      <text class="role" x="134.3" y="228">Mobile Engineer</text>
+      <text class="meta" x="134.3" y="248">Hokenso (Hitachi eBworx) · Oct 2020 – Jun 2021</text>
+      <text class="sum" x="120.3" y="276">Front-end team on a Great Eastern (SG) project.</text>
+      <text class="stack" x="120.3" y="294" fill="#8B7BFF">Vue · Cordova · Tailwind CSS</text>
+      <rect x="120.3" y="302" height="2" rx="1" width="0" fill="#8B7BFF" opacity="0.6">
+        <animate attributeName="width" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.6250;0.7496;0.7500;1.0000" values="0;0;488;0;0"/>
+      </rect>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.4863;0.5000;0.6113;0.6250;1.0000" values="0;0;1;1;0;0"/>
+      <rect x="181.5" y="196" width="520" height="110" rx="14" fill="#16162A" stroke="#8B7BFF" stroke-opacity="0.45"/>
+      <polygon points="432.5,196.8 441.5,187 450.5,196.8" fill="#16162A"/>
+      <polyline points="432.5,196 441.5,187 450.5,196" fill="none" stroke="#8B7BFF" stroke-opacity="0.45"/>
+      <rect x="197.5" y="214" width="3" height="44" rx="1.5" fill="#8B7BFF"/>
+      <text class="role" x="211.5" y="228">Mobile App Developer</text>
+      <text class="meta" x="211.5" y="248">OCBC (Malaysia) · Jun 2021 – May 2024</text>
+      <text class="sum" x="197.5" y="276">OCBC Mobile Banking: Unit Trust, GWP Transfer, DuitNow XB Scan &amp; Pay.</text>
+      <text class="stack" x="197.5" y="294" fill="#8B7BFF">React · TypeScript · Redux · Cordova</text>
+      <rect x="197.5" y="302" height="2" rx="1" width="0" fill="#8B7BFF" opacity="0.6">
+        <animate attributeName="width" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.5000;0.6246;0.6250;1.0000" values="0;0;488;0;0"/>
+      </rect>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.3613;0.3750;0.4863;0.5000;1.0000" values="0;0;1;1;0;0"/>
+      <rect x="515.8" y="196" width="520" height="110" rx="14" fill="#16162A" stroke="#8B7BFF" stroke-opacity="0.45"/>
+      <polygon points="766.8,196.8 775.8,187 784.8,196.8" fill="#16162A"/>
+      <polyline points="766.8,196 775.8,187 784.8,196" fill="none" stroke="#8B7BFF" stroke-opacity="0.45"/>
+      <rect x="531.8" y="214" width="3" height="44" rx="1.5" fill="#8B7BFF"/>
+      <text class="role" x="545.8" y="228">Front-end Developer</text>
+      <text class="meta" x="545.8" y="248">Decube · May 2024 – Oct 2025</text>
+      <text class="sum" x="531.8" y="276">Front-end for a data observability and data trust platform.</text>
+      <text class="stack" x="531.8" y="294" fill="#8B7BFF">React · Next.js · TypeScript</text>
+      <rect x="531.8" y="302" height="2" rx="1" width="0" fill="#8B7BFF" opacity="0.6">
+        <animate attributeName="width" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.3750;0.4996;0.5000;1.0000" values="0;0;488;0;0"/>
+      </rect>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.2363;0.2500;0.3613;0.3750;1.0000" values="0;0;1;1;0;0"/>
+      <rect x="656.0" y="196" width="520" height="110" rx="14" fill="#16162A" stroke="#8B7BFF" stroke-opacity="0.45"/>
+      <polygon points="931.6,196.8 940.6,187 949.6,196.8" fill="#16162A"/>
+      <polyline points="931.6,196 940.6,187 949.6,196" fill="none" stroke="#8B7BFF" stroke-opacity="0.45"/>
+      <rect x="672.0" y="214" width="3" height="44" rx="1.5" fill="#8B7BFF"/>
+      <text class="role" x="686.0" y="228">Senior Frontend Developer</text>
+      <text class="meta" x="686.0" y="248">Ryt Bank · Oct 2025 – Feb 2026</text>
+      <text class="sum" x="672.0" y="276">Built the Ryt Bank app, incl. the CNY rewards referral dashboard.</text>
+      <text class="stack" x="672.0" y="294" fill="#8B7BFF">React Native · React · TypeScript · React Query</text>
+      <rect x="672.0" y="302" height="2" rx="1" width="0" fill="#8B7BFF" opacity="0.6">
+        <animate attributeName="width" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.2500;0.3746;0.3750;1.0000" values="0;0;488;0;0"/>
+      </rect>
+    </g>
+    <g opacity="0"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.1113;0.1250;0.2363;0.2500;1.0000" values="0;0;1;1;0;0"/>
+      <rect x="656.0" y="196" width="520" height="110" rx="14" fill="#16162A" stroke="#8B7BFF" stroke-opacity="0.45"/>
+      <polygon points="1005.3,196.8 1014.3,187 1023.3,196.8" fill="#16162A"/>
+      <polyline points="1005.3,196 1014.3,187 1023.3,196" fill="none" stroke="#8B7BFF" stroke-opacity="0.45"/>
+      <rect x="672.0" y="214" width="3" height="44" rx="1.5" fill="#8B7BFF"/>
+      <text class="role" x="686.0" y="228">Mobile App Developer</text>
+      <text class="meta" x="686.0" y="248">Data Flows Sdn. Bhd. · Jun 2026 – Dec 2026</text>
+      <text class="sum" x="672.0" y="276">React Native &amp; Flutter apps for AIA Malaysia and Caring Pharmacy.</text>
+      <text class="stack" x="672.0" y="294" fill="#8B7BFF">React Native · Flutter · React · TypeScript</text>
+      <rect x="672.0" y="302" height="2" rx="1" width="0" fill="#8B7BFF" opacity="0.6">
+        <animate attributeName="width" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.1250;0.2496;0.2500;1.0000" values="0;0;488;0;0"/>
+      </rect>
+    </g>
+    <g opacity="1"><animate attributeName="opacity" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.1113;0.1250;0.9863;1.0000" values="1;1;0;0;1"/>
+      <rect x="656.0" y="196" width="520" height="110" rx="14" fill="#16162A" stroke="#3DD9FF" stroke-opacity="0.45"/>
+      <polygon points="1066.4,196.8 1075.4,187 1084.4,196.8" fill="#16162A"/>
+      <polyline points="1066.4,196 1075.4,187 1084.4,196" fill="none" stroke="#3DD9FF" stroke-opacity="0.45"/>
+      <rect x="672.0" y="214" width="3" height="44" rx="1.5" fill="#3DD9FF"/>
+      <text class="role" x="686.0" y="228">Full Stack Engineer</text>
+      <text class="meta" x="686.0" y="248">Ministry of Finance, Malaysia · Dec 2026 – present</text>
+      <text class="sum" x="672.0" y="276">Internal applications for MOF&#x27;s various departments.</text>
+      <text class="stack" x="672.0" y="294" fill="#3DD9FF">React · TypeScript · React Query · Go · PostgreSQL</text>
+      <rect x="672.0" y="302" height="2" rx="1" width="0" fill="#3DD9FF" opacity="0.6">
+        <animate attributeName="width" begin="3.3s" dur="25.6s" repeatCount="indefinite" keyTimes="0.0000;0.1246;0.1250;1.0000" values="0;488;0;0"/>
+      </rect>
+    </g>
     </g>
   </g>
 </svg>

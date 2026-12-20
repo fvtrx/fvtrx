@@ -115,71 +115,127 @@ header = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" v
 open(f"{OUT}/header.svg", "w").write(header)
 
 # ---------------- timeline ----------------
+# (year position, label, short date, role, company · dates, one-line summary, stack)
 jobs = [
-    (2018.70, "Graduan", "2018 · Intern"),
-    (2019.70, "IMT Tech", "2019"),
-    (2020.78, "Hokenso", "2020"),
-    (2021.45, "OCBC", "2021"),
-    (2024.35, "Decube", "2024"),
-    (2025.78, "Ryt Bank", "2025"),
-    (2026.42, "Data Flows", "2026"),
-    (2026.95, "MOF Malaysia", "Now"),
+    (2018.70, "Graduan", "2018", "Web Developer Intern", "Graduan · Sep 2018 – Dec 2018",
+     "Built a support site in Laravel.", "Laravel · Sass"),
+    (2019.70, "IMT Tech", "2019", "Mobile Developer", "IMT Tech · Sep 2019 – Oct 2020",
+     "Building-management apps, shipped to the App Store and Google Play.", "NativeScript · Vue"),
+    (2020.78, "Hokenso", "2020", "Mobile Engineer", "Hokenso (Hitachi eBworx) · Oct 2020 – Jun 2021",
+     "Front-end team on a Great Eastern (SG) project.", "Vue · Cordova · Tailwind CSS"),
+    (2021.45, "OCBC", "2021", "Mobile App Developer", "OCBC (Malaysia) · Jun 2021 – May 2024",
+     "OCBC Mobile Banking: Unit Trust, GWP Transfer, DuitNow XB Scan & Pay.", "React · TypeScript · Redux · Cordova"),
+    (2024.35, "Decube", "2024", "Front-end Developer", "Decube · May 2024 – Oct 2025",
+     "Front-end for a data observability and data trust platform.", "React · Next.js · TypeScript"),
+    (2025.78, "Ryt Bank", "2025", "Senior Frontend Developer", "Ryt Bank · Oct 2025 – Feb 2026",
+     "Built the Ryt Bank app, incl. the CNY rewards referral dashboard.", "React Native · React · TypeScript · React Query"),
+    (2026.42, "Data Flows", "2026", "Mobile App Developer", "Data Flows Sdn. Bhd. · Jun 2026 – Dec 2026",
+     "React Native & Flutter apps for AIA Malaysia and Caring Pharmacy.", "React Native · Flutter · React · TypeScript"),
+    (2026.95, "MOF Malaysia", "Now", "Full Stack Engineer", "Ministry of Finance, Malaysia · Dec 2026 – present",
+     "Internal applications for MOF's various departments.", "React · TypeScript · React Query · Go · PostgreSQL"),
 ]
+W_SVG, H_SVG = 1200, 330
 L, R = 90, 1110; Y0, Y1 = 2018.4, 2027.25
 xs = lambda y: L + (y - Y0) / (Y1 - Y0) * (R - L)
-LINE_Y = 112; DUR = 3.2
-lw = R - L
-items = []
-for i, (yr, name, sub) in enumerate(jobs):
+LINE_Y = 96; DUR = 3.2; lw = R - L
+CARD_W, CARD_H, CARD_Y = 520, 110, 196
+SLOT, FADE = 3.2, 0.35
+order = list(range(len(jobs)))[::-1]          # newest first, like the README cards
+C = SLOT * len(order)                          # one full spotlight loop
+BEGIN = f"{DUR + 0.1:.1f}s"
+
+def track(k, on, off):
+    """keyTimes/values for slot k: `on` while active (with fades), `off` otherwise; wraps at loop end."""
+    s, e = k * SLOT, (k + 1) * SLOT
+    if k == 0:
+        pts = [(0, on), (e - FADE, on), (e, off), (C - FADE, off), (C, on)]
+    else:
+        pts = [(0, off), (s - FADE, off), (s, on), (e - FADE, on), (e, off), (C, off)]
+        if e >= C:
+            pts = [(0, off), (s - FADE, off), (s, on), (C - FADE, on), (C, off)]
+    return ";".join(f"{t / C:.4f}" for t, _ in pts), ";".join(str(v) for _, v in pts)
+
+def anim(attr, k, on, off):
+    kt, v = track(k, on, off)
+    return f'<animate attributeName="{attr}" begin="{BEGIN}" dur="{C:.1f}s" repeatCount="indefinite" keyTimes="{kt}" values="{v}"/>'
+
+dots, cards = [], []
+for i, (yr, label, short, role, meta, summary, stack) in enumerate(jobs):
     x = xs(yr); up = i % 2 == 0
+    k = order.index(i)
     delay = (x - L) / lw * DUR
     current = i == len(jobs) - 1
     col = "#3DD9FF" if current else "#8B7BFF"
-    ty = LINE_Y - 46 if up else LINE_Y + 40
-    sy = ty + 20
-    stem_y2 = LINE_Y - 30 if up else LINE_Y + 30
-    pulse = f'''
+    ty = LINE_Y - 40 if up else LINE_Y + 40
+    base_fill = "#3DD9FF" if current else "#A3A3C2"
+    pulse = f"""
       <circle cx="{x:.1f}" cy="{LINE_Y}" r="8" fill="none" stroke="{col}" stroke-width="2">
         <animate attributeName="r" begin="{delay+0.3:.2f}s" dur="1.8s" values="8;22" repeatCount="indefinite"/>
         <animate attributeName="opacity" begin="{delay+0.3:.2f}s" dur="1.8s" values="0.9;0" repeatCount="indefinite"/>
-      </circle>''' if current else ""
-    items.append(f'''
-    <g class="pop" style="animation-delay:{delay:.2f}s">
-      {pulse}
+      </circle>""" if current else ""
+    dots.append(f"""
+    <g class="pop" style="animation-delay:{delay:.2f}s">{pulse}
+      <circle cx="{x:.1f}" cy="{LINE_Y}" r="15" fill="{col}" fill-opacity="0.18" stroke="{col}" stroke-opacity="0.6" opacity="{1 if k == 0 else 0}">{anim("opacity", k, 1, 0)}</circle>
       <circle cx="{x:.1f}" cy="{LINE_Y}" r="7" fill="#0B0B14" stroke="{col}" stroke-width="3"/>
-      <text class="co{' cur' if current else ''}" x="{x:.1f}" y="{ty}" text-anchor="middle">{name}</text>
-      <text class="yr" x="{x:.1f}" y="{sy}" text-anchor="middle">{sub}</text>
-    </g>''')
-ticks = "".join(
-    f'<text class="tick" x="{xs(y):.1f}" y="{LINE_Y+5}" text-anchor="middle" dy="-14" opacity="0">{y}</text>'
-    for y in []
-)
-timeline = f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Career timeline from 2018 to now">
-  <title>Career timeline: Graduan, IMT Tech, Hokenso, OCBC, Decube, Ryt Bank, Data Flows, Ministry of Finance Malaysia</title>
+      <circle cx="{x:.1f}" cy="{LINE_Y}" r="3" fill="{col}" opacity="{1 if k == 0 else 0}">{anim("opacity", k, 1, 0)}</circle>
+      <text class="co" x="{x:.1f}" y="{ty}" text-anchor="middle" fill="{'#FFFFFF' if k == 0 else base_fill}">{html.escape(label)}{anim("fill", k, "#FFFFFF", base_fill)}</text>
+      <text class="yr" x="{x:.1f}" y="{ty + 18}" text-anchor="middle">{short}</text>
+    </g>""")
+
+    cx = min(max(x - CARD_W / 2, 24), W_SVG - 24 - CARD_W)
+    pkt, pv = track(k, 1, 0)
+    # progress bar: grows across the slot
+    s0 = k * SLOT
+    bar_kt = ";".join(f"{t / C:.4f}" for t in ([0, s0, s0 + SLOT - 0.01, s0 + SLOT, C] if k else [0, SLOT - 0.01, SLOT, C]))
+    bar_v = ";".join(str(v) for v in ([0, 0, CARD_W - 32, 0, 0] if k else [0, CARD_W - 32, 0, 0]))
+    cards.append(f"""
+    <g opacity="{1 if k == 0 else 0}">{anim("opacity", k, 1, 0)}
+      <rect x="{cx:.1f}" y="{CARD_Y}" width="{CARD_W}" height="{CARD_H}" rx="14" fill="#16162A" stroke="{col}" stroke-opacity="0.45"/>
+      <polygon points="{x-9:.1f},{CARD_Y + 0.8} {x:.1f},{CARD_Y - 9} {x+9:.1f},{CARD_Y + 0.8}" fill="#16162A"/>
+      <polyline points="{x-9:.1f},{CARD_Y} {x:.1f},{CARD_Y - 9} {x+9:.1f},{CARD_Y}" fill="none" stroke="{col}" stroke-opacity="0.45"/>
+      <rect x="{cx + 16:.1f}" y="{CARD_Y + 18}" width="3" height="44" rx="1.5" fill="{col}"/>
+      <text class="role" x="{cx + 30:.1f}" y="{CARD_Y + 32}">{html.escape(role)}</text>
+      <text class="meta" x="{cx + 30:.1f}" y="{CARD_Y + 52}">{html.escape(meta)}</text>
+      <text class="sum" x="{cx + 16:.1f}" y="{CARD_Y + 80}">{html.escape(summary)}</text>
+      <text class="stack" x="{cx + 16:.1f}" y="{CARD_Y + 98}" fill="{col}">{html.escape(stack)}</text>
+      <rect x="{cx + 16:.1f}" y="{CARD_Y + CARD_H - 4}" height="2" rx="1" width="0" fill="{col}" opacity="0.6">
+        <animate attributeName="width" begin="{BEGIN}" dur="{C:.1f}s" repeatCount="indefinite" keyTimes="{bar_kt}" values="{bar_v}"/>
+      </rect>
+    </g>""")
+
+timeline = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W_SVG}" height="{H_SVG}" viewBox="0 0 {W_SVG} {H_SVG}" role="img" aria-label="Career timeline from 2018 to now">
+  <title>Career timeline: {", ".join(f"{j[3]} at {j[4]}" for j in jobs[::-1])}</title>
   <defs>
     <linearGradient id="g" x1="{L}" x2="{R}" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#8B7BFF"/><stop offset="0.7" stop-color="#FF6B9D"/><stop offset="1" stop-color="#3DD9FF"/>
     </linearGradient>
-    <clipPath id="frame"><rect width="1200" height="220" rx="20"/></clipPath>
+    <clipPath id="frame"><rect width="{W_SVG}" height="{H_SVG}" rx="20"/></clipPath>
   </defs>
   <style>
-    .co  {{ font: 700 16px {SANS}; fill: #E8E8F5; }}
-    .cur {{ fill: #3DD9FF; }}
-    .yr  {{ font: 500 12px {MONO}; fill: #7A7A9A; }}
-    .pop {{ opacity: 0; animation: pop .5s cubic-bezier(.2,.9,.3,1.3) forwards; transform-box: fill-box; transform-origin: center; }}
-    @keyframes pop {{ from {{ opacity: 0; transform: scale(.6) }} to {{ opacity: 1; transform: none }} }}
-    @media (prefers-reduced-motion: reduce) {{ .pop {{ animation: none; opacity: 1; }} }}
+    .co    {{ font: 700 16px {SANS}; }}
+    .yr    {{ font: 500 12px {MONO}; fill: #6E6E8F; }}
+    .role  {{ font: 700 17px {SANS}; fill: #F2F2FA; }}
+    .meta  {{ font: 500 12.5px {MONO}; fill: #8A8AA8; }}
+    .sum   {{ font: 400 14.5px {SANS}; fill: #D4D4E4; }}
+    .stack {{ font: 600 11.5px {MONO}; letter-spacing: .3px; }}
+    .pop   {{ opacity: 0; animation: pop .5s cubic-bezier(.2,.9,.3,1.3) forwards; }}
+    .cards {{ opacity: 0; animation: show .5s ease-out {DUR:.1f}s forwards; }}
+    @keyframes pop  {{ from {{ opacity: 0; transform: translateY(6px) }} to {{ opacity: 1; transform: none }} }}
+    @keyframes show {{ from {{ opacity: 0; transform: translateY(8px) }} to {{ opacity: 1; transform: none }} }}
+    @media (prefers-reduced-motion: reduce) {{ .pop, .cards {{ animation: none; opacity: 1; }} }}
   </style>
   <g clip-path="url(#frame)">
-    <rect width="1200" height="220" fill="#0B0B14"/>
+    <rect width="{W_SVG}" height="{H_SVG}" fill="#0B0B14"/>
     <line x1="{L}" y1="{LINE_Y}" x2="{R}" y2="{LINE_Y}" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="4" stroke-linecap="round"/>
     <line x1="{L}" y1="{LINE_Y}" x2="{R}" y2="{LINE_Y}" stroke="url(#g)" stroke-width="4" stroke-linecap="round" stroke-dasharray="{lw}" stroke-dashoffset="{lw}">
       <animate attributeName="stroke-dashoffset" from="{lw}" to="0" dur="{DUR}s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.2 1"/>
     </line>
-    {"".join(items)}
+    {"".join(dots)}
+    <g class="cards">{"".join(cards)}
+    </g>
   </g>
 </svg>
-'''
+"""
 open(f"{OUT}/timeline.svg", "w").write(timeline)
 
 # ---------------- equalizer ----------------

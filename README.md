@@ -51,7 +51,7 @@ I started as a mobile developer in **September 2019**. Since then I've shipped b
 
 ## Work experience
 
-<img src="./assets/timeline.svg" alt="Career timeline: Graduan (2018), IMT Tech (2019), Hokenso (2020), OCBC (2021), Decube (2024), Ryt Bank (2025), Data Flows (2026), Ministry of Finance Malaysia (now)" width="100%" />
+<img src="./assets/timeline.svg" alt="Animated career timeline that spotlights each role in turn: Graduan (2018), IMT Tech (2019), Hokenso (2020), OCBC (2021), Decube (2024), Ryt Bank (2025), Data Flows (2026), Ministry of Finance Malaysia (now). Full details are in the cards below." width="100%" />
 
 <sub>Click a role to expand it.</sub>
 
