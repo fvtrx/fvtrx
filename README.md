@@ -53,40 +53,123 @@ I started as a mobile developer in **September 2019**. Since then I've shipped b
 
 <img src="./assets/timeline.svg" alt="Career timeline: Graduan (2018), IMT Tech (2019), Hokenso (2020), OCBC (2021), Decube (2024), Ryt Bank (2025), Data Flows (2026), Ministry of Finance Malaysia (now)" width="100%" />
 
+<sub>Click a role to expand it.</sub>
 
-**Full Stack Engineer** · [Ministry of Finance, Malaysia](https://mof.gov.my/portal/en/)<br />
-<sub>Dec 2026 – present · React, TypeScript, React Query, Go, PostgreSQL</sub><br />
-Internal applications for MOF's various departments.
+<details open>
+<summary><b>Full Stack Engineer</b> · <a href="https://mof.gov.my/portal/en/">Ministry of Finance, Malaysia</a> &nbsp;<img src="./assets/now.svg" alt="Current role" height="16" align="absmiddle" /><br />
+<sub><code>Dec 2026 – present</code></sub></summary>
+<br />
+<blockquote>
+<p>Internal applications for MOF's various departments.</p>
+<p><img src="https://img.shields.io/badge/React-16162A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-16162A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React_Query-16162A?style=flat-square&logo=reactquery&logoColor=FF4154" alt="React Query" />
+<img src="https://img.shields.io/badge/Go-16162A?style=flat-square&logo=go&logoColor=00ADD8" alt="Go" />
+<img src="https://img.shields.io/badge/PostgreSQL-16162A?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" /></p>
+</blockquote>
+</details>
 
-**Mobile App Developer** · Data Flows Sdn. Bhd.<br />
-<sub>Jun 2026 – Dec 2026 · React Native, Flutter, React, TypeScript</sub><br />
-React Native and Flutter apps for clients like AIA Malaysia and Caring Pharmacy. Shipped features and fixes, reviewed code and mentored junior developers.
+<details>
+<summary><b>Mobile App Developer</b> · Data Flows Sdn. Bhd.<br />
+<sub><code>Jun 2026 – Dec 2026</code></sub></summary>
+<br />
+<blockquote>
+<p>React Native and Flutter apps for clients like AIA Malaysia and Caring Pharmacy.</p>
+<ul>
+  <li>Shipped features and fixes</li>
+  <li>Reviewed code and mentored junior developers</li>
+</ul>
+<p><img src="https://img.shields.io/badge/React_Native-16162A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+<img src="https://img.shields.io/badge/Flutter-16162A?style=flat-square&logo=flutter&logoColor=02569B" alt="Flutter" />
+<img src="https://img.shields.io/badge/React-16162A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-16162A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /></p>
+</blockquote>
+</details>
 
-<sub>Career break · Mar 2026 – Apr 2026</sub>
+<p><sub>&nbsp;&nbsp;☕&nbsp; <i>Career break · Mar 2026 – Apr 2026</i></sub></p>
 
-**Senior Frontend Developer** · Ryt Bank<br />
-<sub>Oct 2025 – Feb 2026 · React Native, React, TypeScript, React Query</sub><br />
-Built the Ryt Bank mobile app and integrated it with the bank's backend APIs. Worked on CNY campaign features, including the rewards referral dashboard.
+<details>
+<summary><b>Senior Frontend Developer</b> · Ryt Bank<br />
+<sub><code>Oct 2025 – Feb 2026</code></sub></summary>
+<br />
+<blockquote>
+<p>Built the Ryt Bank mobile app and integrated it with the bank's backend APIs.</p>
+<ul>
+  <li>Worked on CNY campaign features, including the rewards referral dashboard</li>
+</ul>
+<p><img src="https://img.shields.io/badge/React_Native-16162A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+<img src="https://img.shields.io/badge/React-16162A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-16162A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+<img src="https://img.shields.io/badge/React_Query-16162A?style=flat-square&logo=reactquery&logoColor=FF4154" alt="React Query" /></p>
+</blockquote>
+</details>
 
-**Front-end Developer** · [Decube](https://www.decube.io/)<br />
-<sub>May 2024 – Oct 2025 · React, Next.js, TypeScript</sub><br />
-Front-end for a data observability and data trust platform.
+<details>
+<summary><b>Front-end Developer</b> · <a href="https://www.decube.io/">Decube</a><br />
+<sub><code>May 2024 – Oct 2025</code></sub></summary>
+<br />
+<blockquote>
+<p>Front-end for a data observability and data trust platform.</p>
+<p><img src="https://img.shields.io/badge/React-16162A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Next.js-16162A?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
+<img src="https://img.shields.io/badge/TypeScript-16162A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /></p>
+</blockquote>
+</details>
 
-**Mobile App Developer** · [OCBC (Malaysia)](https://www.ocbc.com.my/)<br />
-<sub>Jun 2021 – May 2024 · React, TypeScript, Redux, Cordova</sub><br />
-Developed and maintained the OCBC Mobile Banking App. Shipped Online Unit Trust, GWP Money Transfer and DuitNow Cross-Border (XB) Scan and Pay.
+<details>
+<summary><b>Mobile App Developer</b> · <a href="https://www.ocbc.com.my/">OCBC (Malaysia)</a><br />
+<sub><code>Jun 2021 – May 2024</code></sub></summary>
+<br />
+<blockquote>
+<p>Developed and maintained the OCBC Mobile Banking App. Shipped:</p>
+<ul>
+  <li>Online Unit Trust</li>
+  <li>GWP Money Transfer</li>
+  <li>DuitNow Cross-Border (XB) Scan and Pay</li>
+</ul>
+<p><img src="https://img.shields.io/badge/React-16162A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/TypeScript-16162A?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Redux-16162A?style=flat-square&logo=redux&logoColor=764ABC" alt="Redux" />
+<img src="https://img.shields.io/badge/Cordova-16162A?style=flat-square&logo=apachecordova&logoColor=E8E8E8" alt="Cordova" /></p>
+</blockquote>
+</details>
 
-**Mobile Engineer** · [Hokenso (Hitachi eBworx)](http://www.hitachi-ebworx.com/)<br />
-<sub>Oct 2020 – Jun 2021 · Vue, Cordova, Tailwind CSS</sub><br />
-Front-end team on a Great Eastern (SG) project, delivering requirements from business consultants and QA.
+<details>
+<summary><b>Mobile Engineer</b> · <a href="http://www.hitachi-ebworx.com/">Hokenso (Hitachi eBworx)</a><br />
+<sub><code>Oct 2020 – Jun 2021</code></sub></summary>
+<br />
+<blockquote>
+<p>Front-end team on a Great Eastern (SG) project, delivering requirements from business consultants and QA.</p>
+<p><img src="https://img.shields.io/badge/Vue-16162A?style=flat-square&logo=vuedotjs&logoColor=4FC08D" alt="Vue" />
+<img src="https://img.shields.io/badge/Cordova-16162A?style=flat-square&logo=apachecordova&logoColor=E8E8E8" alt="Cordova" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-16162A?style=flat-square&logo=tailwindcss&logoColor=38B2AC" alt="Tailwind CSS" /></p>
+</blockquote>
+</details>
 
-**Mobile Developer** · [IMT Tech](https://www.imttech.co/)<br />
-<sub>Sep 2019 – Oct 2020 · NativeScript, Vue</sub><br />
-Designed and built building-management mobile apps, and maintained their App Store and Google Play releases.
+<details>
+<summary><b>Mobile Developer</b> · <a href="https://www.imttech.co/">IMT Tech</a><br />
+<sub><code>Sep 2019 – Oct 2020</code></sub></summary>
+<br />
+<blockquote>
+<p>Designed and built building-management mobile apps.</p>
+<ul>
+  <li>Maintained their App Store and Google Play releases</li>
+</ul>
+<p><img src="https://img.shields.io/badge/NativeScript-16162A?style=flat-square&logo=nativescript&logoColor=65ADF1" alt="NativeScript" />
+<img src="https://img.shields.io/badge/Vue-16162A?style=flat-square&logo=vuedotjs&logoColor=4FC08D" alt="Vue" /></p>
+</blockquote>
+</details>
 
-**Web Developer Intern** · [Graduan](https://graduan.com/)<br />
-<sub>Sep 2018 – Dec 2018 · Laravel, Sass</sub><br />
-Built a support site in Laravel.
+<details>
+<summary><b>Web Developer Intern</b> · <a href="https://graduan.com/">Graduan</a><br />
+<sub><code>Sep 2018 – Dec 2018</code></sub></summary>
+<br />
+<blockquote>
+<p>Built a support site in Laravel.</p>
+<p><img src="https://img.shields.io/badge/Laravel-16162A?style=flat-square&logo=laravel&logoColor=FF2D20" alt="Laravel" />
+<img src="https://img.shields.io/badge/Sass-16162A?style=flat-square&logo=sass&logoColor=CC6699" alt="Sass" /></p>
+</blockquote>
+</details>
 
 ## Projects
 
