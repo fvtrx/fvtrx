@@ -51,7 +51,7 @@ I started as a mobile developer in **September 2019**. Since then I've shipped b
 
 ## Work experience
 
-<img src="./assets/timeline.svg" alt="Animated career timeline that spotlights each role in turn: Graduan (2018), IMT Tech (2019), Hokenso (2020), OCBC (2021), Decube (2024), Ryt Bank (2025), Data Flows (2026), Ministry of Finance Malaysia (now). Full details are in the cards below." width="100%" />
+<img src="./assets/timeline.svg" alt="Animated career timeline that spotlights each role in turn: Web Developer Intern at Graduan (2018), Mobile Developer at IMT Tech (2019–2020), Mobile Engineer at Hokenso (2020–2021), Mobile App Developer at OCBC Malaysia (2021–2024), Front-end Developer at Decube (2024–2025), Senior Frontend Developer at Ryt Bank (2025–2026), Mobile App Developer at Data Flows (2026), and Full Stack Engineer at the Ministry of Finance, Malaysia (now)." width="100%" />
 
 ## Projects
 

@@ -38,8 +38,7 @@ for i, p in enumerate(phrases):
     <clipPath id="c{i}"><rect x="{X0}" y="{Y-30}" height="44" width="{w if i == 0 else 0:.1f}">
       <animate attributeName="width" dur="{T}s" repeatCount="indefinite" keyTimes="{kt}" values="{vals}"/>
     </rect></clipPath>
-    <text class="type" x="{X0}" y="{Y}" clip-path="url(#c{i})" opacity="{1 if i == 0 else 0}">{html.escape(p)}
-      <animate attributeName="opacity" dur="{T}s" repeatCount="indefinite" calcMode="discrete" keyTimes="{vis_kt(i)}" values="{vis_vals(i)}"/></text>''')
+    <text class="type" x="{X0}" y="{Y}" clip-path="url(#c{i})" opacity="{1 if i == 0 else 0}">{html.escape(p)}<animate attributeName="opacity" dur="{T}s" repeatCount="indefinite" calcMode="discrete" keyTimes="{vis_kt(i)}" values="{vis_vals(i)}"/></text>''')
     typing.append(f'''<!--cursor-{i}-->''')
 # cursor follows whichever phrase is active: build a combined x track
 pts = []
@@ -140,7 +139,7 @@ xs = lambda y: L + (y - Y0) / (Y1 - Y0) * (R - L)
 LINE_Y = 96; DUR = 3.2; lw = R - L
 CARD_W, CARD_H, CARD_Y = 520, 110, 196
 SLOT, FADE = 3.2, 0.35
-order = list(range(len(jobs)))[::-1]          # newest first, like the README cards
+order = list(range(len(jobs)))                # oldest first, following the timeline
 C = SLOT * len(order)                          # one full spotlight loop
 BEGIN = f"{DUR + 0.1:.1f}s"
 
