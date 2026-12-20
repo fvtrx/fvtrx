@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Career timeline from 2018 to now">
+  <title>Career timeline: Graduan, IMT Tech, Hokenso, OCBC, Decube, Ryt Bank, Data Flows, Ministry of Finance Malaysia</title>
+  <defs>
+    <linearGradient id="g" x1="90" x2="1110" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8B7BFF"/><stop offset="0.7" stop-color="#FF6B9D"/><stop offset="1" stop-color="#3DD9FF"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="220" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .co  { font: 700 16px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #E8E8F5; }
+    .cur { fill: #3DD9FF; }
+    .yr  { font: 500 12px ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #7A7A9A; }
+    .pop { opacity: 0; animation: pop .5s cubic-bezier(.2,.9,.3,1.3) forwards; transform-box: fill-box; transform-origin: center; }
+    @keyframes pop { from { opacity: 0; transform: scale(.6) } to { opacity: 1; transform: none } }
+    @media (prefers-reduced-motion: reduce) { .pop { animation: none; opacity: 1; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="220" fill="#0B0B14"/>
+    <line x1="90" y1="112" x2="1110" y2="112" stroke="#FFFFFF" stroke-opacity="0.07" stroke-width="4" stroke-linecap="round"/>
+    <line x1="90" y1="112" x2="1110" y2="112" stroke="url(#g)" stroke-width="4" stroke-linecap="round" stroke-dasharray="1020" stroke-dashoffset="1020">
+      <animate attributeName="stroke-dashoffset" from="1020" to="0" dur="3.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.2 1"/>
+    </line>
+    
+    <g class="pop" style="animation-delay:0.11s">
+      
+      <circle cx="124.6" cy="112" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
+      <text class="co" x="124.6" y="66" text-anchor="middle">Graduan</text>
+      <text class="yr" x="124.6" y="86" text-anchor="middle">2018 · Intern</text>
+    </g>
+    <g class="pop" style="animation-delay:0.47s">
+      
+      <circle cx="239.8" cy="112" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
+      <text class="co" x="239.8" y="152" text-anchor="middle">IMT Tech</text>
+      <text class="yr" x="239.8" y="172" text-anchor="middle">2019</text>
+    </g>
+    <g class="pop" style="animation-delay:0.86s">
+      
+      <circle cx="364.3" cy="112" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
+      <text class="co" x="364.3" y="66" text-anchor="middle">Hokenso</text>
+      <text class="yr" x="364.3" y="86" text-anchor="middle">2020</text>
+    </g>
+    <g class="pop" style="animation-delay:1.10s">
+      
+      <circle cx="441.5" cy="112" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
+      <text class="co" x="441.5" y="152" text-anchor="middle">OCBC</text>
+      <text class="yr" x="441.5" y="172" text-anchor="middle">2021</text>
+    </g>
+    <g class="pop" style="animation-delay:2.15s">
+      
+      <circle cx="775.8" cy="112" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
+      <text class="co" x="775.8" y="66" text-anchor="middle">Decube</text>
+      <text class="yr" x="775.8" y="86" text-anchor="middle">2024</text>
+    </g>
+    <g class="pop" style="animation-delay:2.67s">
+      
+      <circle cx="940.6" cy="112" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
+      <text class="co" x="940.6" y="152" text-anchor="middle">Ryt Bank</text>
+      <text class="yr" x="940.6" y="172" text-anchor="middle">2025</text>
+    </g>
+    <g class="pop" style="animation-delay:2.90s">
+      
+      <circle cx="1014.3" cy="112" r="7" fill="#0B0B14" stroke="#8B7BFF" stroke-width="3"/>
+      <text class="co" x="1014.3" y="66" text-anchor="middle">Data Flows</text>
+      <text class="yr" x="1014.3" y="86" text-anchor="middle">2026</text>
+    </g>
+    <g class="pop" style="animation-delay:3.09s">
+      
+      <circle cx="1075.4" cy="112" r="8" fill="none" stroke="#3DD9FF" stroke-width="2">
+        <animate attributeName="r" begin="3.39s" dur="1.8s" values="8;22" repeatCount="indefinite"/>
+        <animate attributeName="opacity" begin="3.39s" dur="1.8s" values="0.9;0" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1075.4" cy="112" r="7" fill="#0B0B14" stroke="#3DD9FF" stroke-width="3"/>
+      <text class="co cur" x="1075.4" y="152" text-anchor="middle">MOF Malaysia</text>
+      <text class="yr" x="1075.4" y="172" text-anchor="middle">Now</text>
+    </g>
+  </g>
+</svg>

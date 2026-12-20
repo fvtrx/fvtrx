@@ -1,17 +1,12 @@
-<h1 align="center">Abdullah Fitri</h1>
+<a href="https://fvtrx.dev">
+  <img src="./assets/header.svg" alt="Abdullah Fitri. Software Engineer in Malaysia, building web and mobile products since 2019." width="100%" />
+</a>
 
 <p align="center">
-  <strong>Software Engineer</strong> in Malaysia, building web and mobile products since 2019.<br />
-  You can just call me Fit, or Fitri.
+  <a href="https://fvtrx.dev"><img src="https://img.shields.io/badge/fvtrx.dev-0B0B14?style=flat-square&logo=googlechrome&logoColor=3DD9FF" alt="fvtrx.dev" /></a>
+  <a href="https://www.linkedin.com/in/abdullah-fitri-che-wan-a39323165/"><img src="https://img.shields.io/badge/LinkedIn-0B0B14?style=flat-square&logo=linkedin&logoColor=8B7BFF" alt="LinkedIn" /></a>
+  <a href="https://x.com/fvtrx"><img src="https://img.shields.io/badge/@fvtrx-0B0B14?style=flat-square&logo=x&logoColor=FF6B9D" alt="X" /></a>
 </p>
-
-<p align="center">
-  <a href="https://fvtrx.dev">fvtrx.dev</a> ·
-  <a href="https://www.linkedin.com/in/abdullah-fitri-che-wan-a39323165/">LinkedIn</a> ·
-  <a href="https://x.com/fvtrx">X</a>
-</p>
-
----
 
 ## About
 
@@ -19,7 +14,7 @@ I'm a **Full Stack Engineer** at the [Ministry of Finance, Malaysia](https://mof
 
 I started as a mobile developer in **September 2019**. Since then I've shipped banking apps, data platforms and client apps across front-end, mobile and full stack work. Outside of code, I coach vocals and percussion part-time.
 
-*Sometimes, I do sing.*
+<img src="./assets/equalizer.svg" alt="" height="18" align="absmiddle" />&nbsp; *Sometimes, I do sing.*
 
 ## Tech stack
 
@@ -55,6 +50,9 @@ I started as a mobile developer in **September 2019**. Since then I've shipped b
 ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
 
 ## Work experience
+
+<img src="./assets/timeline.svg" alt="Career timeline: Graduan (2018), IMT Tech (2019), Hokenso (2020), OCBC (2021), Decube (2024), Ryt Bank (2025), Data Flows (2026), Ministry of Finance Malaysia (now)" width="100%" />
+
 
 **Full Stack Engineer** · [Ministry of Finance, Malaysia](https://mof.gov.my/portal/en/)<br />
 <sub>Dec 2026 – present · React, TypeScript, React Query, Go, PostgreSQL</sub><br />
@@ -98,6 +96,14 @@ Built a support site in Laravel.
 | [Quran-Sunnah AI](https://www.quran-sunnah-ai.com/) | Understand the Quran and Hadith with AI | Next.js, Tailwind CSS |
 | [Quran-Manzil](https://www.quran-manzil.com/) | Manzil's ayah collection for healing and protection | Next.js, NextUI |
 | [fvtrx.dev](https://fvtrx.dev) | My personal site: career and blog | Next.js, TypeScript |
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fvtrx/fvtrx/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fvtrx/fvtrx/output/snake.svg" />
+  <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/fvtrx/fvtrx/output/snake.svg" />
+</picture>
 
 ## Get in touch
 
