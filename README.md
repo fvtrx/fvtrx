@@ -62,14 +62,6 @@ I started as a mobile developer in **September 2019**. Since then I've shipped b
 | [Quran-Manzil](https://www.quran-manzil.com/) | Manzil's ayah collection for healing and protection | Next.js, NextUI |
 | [fvtrx.dev](https://fvtrx.dev) | My personal site: career and blog | Next.js, TypeScript |
 
-## Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fvtrx/fvtrx/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fvtrx/fvtrx/output/snake.svg" />
-  <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/fvtrx/fvtrx/output/snake.svg" />
-</picture>
-
 ## Get in touch
 
 Open to collaborations, or just a tech chat.
